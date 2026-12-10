@@ -1,0 +1,11 @@
+team,track,track_type,top_speed_kmh,speed_trap_kmh,min_corner_speed_kmh,avg_corner_speed_kmh,lap_time_s,tyre_deg_s_per_lap
+Ferrari,Monza,Low Drag,346.5,341.2,118.0,214.5,79.42,0.065
+Ferrari,Budapest,High Drag,319.2,315.0,127.5,198.2,75.81,0.082
+McLaren,Monza,Low Drag,345.8,340.5,119.2,215.1,79.28,0.058
+McLaren,Budapest,High Drag,318.8,314.6,128.4,199.0,75.64,0.074
+Red Bull Racing,Monza,Low Drag,345.0,339.8,118.4,214.8,79.35,0.061
+Red Bull Racing,Budapest,High Drag,318.0,313.9,127.8,198.6,75.72,0.077
+Mercedes,Monza,Low Drag,344.6,339.1,117.5,213.9,79.55,0.069
+Mercedes,Budapest,High Drag,317.6,313.4,126.9,197.8,75.95,0.085
+Haas F1 Team,Monza,Low Drag,344.2,338.7,116.8,212.7,79.78,0.072
+Haas F1 Team,Budapest,High Drag,316.9,312.8,125.9,196.5,76.24,0.091
